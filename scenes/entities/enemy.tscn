@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c8ct8fpx73mm7"]
+
+[ext_resource type="Script" uid="uid://cc546nxpag8dl" path="res://scenes/entities/enemy.gd" id="1_d7j71"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k12gj"]
+size = Vector2(10, 10)
+
+[node name="Enemy" type="Area2D" unique_id=1921239108]
+collision_layer = 4
+script = ExtResource("1_d7j71")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=818447869]
+z_index = 1
+shape = SubResource("RectangleShape2D_k12gj")
+debug_color = Color(0.70196074, 0.11243386, 0.25644282, 0.41960785)

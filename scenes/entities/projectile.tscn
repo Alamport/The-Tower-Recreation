@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bqpq45mji1bth"]
+
+[ext_resource type="Script" uid="uid://d3a44plgbuchg" path="res://scenes/entities/projectile.gd" id="1_2lp3u"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0qees"]
+
+[node name="ProjectileArea" type="Area2D" unique_id=1724201522]
+collision_layer = 7
+collision_mask = 4
+script = ExtResource("1_2lp3u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1219089387]
+shape = SubResource("CircleShape2D_0qees")
+debug_color = Color(0.70196074, 0.01748574, 0.66509384, 0.41960785)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1942598624]

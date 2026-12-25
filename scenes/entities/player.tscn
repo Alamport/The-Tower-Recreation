@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://csj458g1mk785"]
+
+[ext_resource type="Script" uid="uid://mlkwvo4fbejs" path="res://scenes/entities/player.gd" id="1_ucweq"]
+[ext_resource type="PackedScene" uid="uid://bqpq45mji1bth" path="res://scenes/entities/projectile.tscn" id="2_08t41"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0qees"]
+radius = 100.0
+
+[node name="Tower" type="Node2D" unique_id=1142078163]
+script = ExtResource("1_ucweq")
+projectile_scene = ExtResource("2_08t41")
+
+[node name="RangeArea" type="Area2D" parent="." unique_id=233463891]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RangeArea" unique_id=1862538165]
+shape = SubResource("CircleShape2D_0qees")
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=1520466563]
+autostart = true
