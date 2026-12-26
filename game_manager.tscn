@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://wv2to7e2whc" path="res://assets/Texture/TX Tileset Stone Ground.png" id="1_cffl0"]
 [ext_resource type="PackedScene" uid="uid://csj458g1mk785" path="res://scenes/entities/player.tscn" id="2_pyh3q"]
 [ext_resource type="PackedScene" uid="uid://c8ct8fpx73mm7" path="res://scenes/entities/enemy.tscn" id="3_o2178"]
-[ext_resource type="Texture2D" uid="uid://bithcdrhcjb7j" path="res://lnvCuA.png" id="4_d5upp"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rwm0n"]
 texture = ExtResource("1_cffl0")
@@ -181,6 +180,9 @@ texture = ExtResource("1_cffl0")
 [sub_resource type="TileSet" id="TileSet_ysycn"]
 sources/0 = SubResource("TileSetAtlasSource_rwm0n")
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o2178"]
+load_path = "res://.godot/imported/lnvCuA.png-3bbdf8b29032edd8ee52f14142f8d89f.ctex"
+
 [node name="GameManager" type="Node" unique_id=1885315796]
 
 [node name="Screen" type="TileMapLayer" parent="." unique_id=1224603973]
@@ -196,4 +198,4 @@ position = Vector2(97, 94)
 [node name="LnvCuA" type="Sprite2D" parent="." unique_id=935192995]
 z_index = -1
 scale = Vector2(1.7120659, 1.8118054)
-texture = ExtResource("4_d5upp")
+texture = SubResource("CompressedTexture2D_o2178")
